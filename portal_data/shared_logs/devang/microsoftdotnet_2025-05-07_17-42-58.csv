@@ -1,0 +1,11 @@
+VM Name,Training Name,User Email,Action,Time,Duration (mins),Rate
+microsoft-dot-net-1,microsoftdotnet,dotnetusr@gmail.com,Start,2025-05-02 18:22:26,,
+microsoft-dot-net-1,microsoftdotnet,dotnetusr@gmail.com,Stop,2025-05-02 18:45:16,23.00,30.00
+microsoft-dot-net-1,microsoftdotnet,dotnetusr@gmail.com,Start,2025-05-02 22:07:26,,
+microsoft-dot-net-1,microsoftdotnet,dotnetusr@gmail.com,Stop,2025-05-03 21:45:00,1418.00,30.00
+microsoft-dot-net-1,microsoftdotnet,dotnetusr@gmail.com,Start,2025-05-04 22:32:10,,
+microsoft-dot-net-1,microsoftdotnet,dotnetusr@gmail.com,Stop,2025-05-04 23:18:29,47.00,30.00
+microsoft-dot-net-1,microsoftdotnet,dotnetusr@gmail.com,Start,2025-05-04 23:20:57,,
+microsoft-dot-net-1,microsoftdotnet,dotnetusr@gmail.com,Stop,2025-05-05 00:29:01,69.00,30.00
+microsoft-dot-net-1,microsoftdotnet,dotnetusr@gmail.com,Start,2025-05-05 10:01:35,,
+microsoft-dot-net-1,microsoftdotnet,dotnetusr@gmail.com,Stop,2025-05-07 23:12:24,3671.00,30.00

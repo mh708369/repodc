@@ -1,0 +1,5 @@
+VM Name,Training Name,User Email,Action,Time,Duration (mins),Rate
+paxtest-1,paxtest,paxo1@g.com,Start,2025-10-06 13:23:18,,
+paxtest-1,paxtest,paxo1@g.com,Stop,2025-10-06 13:25:14,2.00,90.00
+paxtest-1,paxtest,paxo1@g.com,Start,2025-10-06 13:30:40,,
+paxtest-1,paxtest,paxo1@g.com,Stop,2025-10-06 17:44:26,254.00,90.00

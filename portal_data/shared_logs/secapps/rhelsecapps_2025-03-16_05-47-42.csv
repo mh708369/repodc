@@ -1,0 +1,5 @@
+VM Name,Training Name,User Email,Action,Time,Duration (mins),Rate
+rhel-secapps-1,rhelsecapps,win16@gmail.com,Start,2025-03-12 22:54:11,,
+rhel-secapps-1,rhelsecapps,win16@gmail.com,Stop,2025-03-13 00:59:01,125.00,35.00
+rhel-secapps-1,rhelsecapps,win16@gmail.com,Start,2025-03-13 09:19:59,,
+rhel-secapps-1,rhelsecapps,win16@gmail.com,Stop,2025-03-13 23:06:55,827.00,35.00

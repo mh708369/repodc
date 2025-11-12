@@ -1,0 +1,73 @@
+VM Name,Training Name,User Email,Action,Time,Duration (mins),Rate
+ctub-10,ctub,ctub10@g.com,Start,2025-10-31 19:13:32,,
+ctub-10,ctub,ctub10@g.com,Stop,2025-10-31 19:18:00,5.00,30.00
+ctub-10,ctub,ctub10@g.com,Start,2025-10-31 23:57:58,,
+ctub-10,ctub,ctub10@g.com,Stop,2025-11-01 00:15:22,18.00,30.00
+ctub-8,ctub,ctub8@g.com,Start,2025-10-31 19:13:33,,
+ctub-8,ctub,ctub8@g.com,Stop,2025-10-31 19:18:00,5.00,30.00
+ctub-8,ctub,ctub8@g.com,Start,2025-11-01 00:01:20,,
+ctub-8,ctub,ctub8@g.com,Stop,2025-11-01 00:15:22,15.00,30.00
+ctub-8,ctub,ctub8@g.com,Start,2025-11-01 00:01:20,,
+ctub-8,ctub,ctub8@g.com,Stop,N/A,0.00,30.00
+ctub-7,ctub,ctub7@g.com,Start,2025-10-31 19:13:33,,
+ctub-7,ctub,ctub7@g.com,Stop,2025-10-31 19:18:00,5.00,30.00
+ctub-7,ctub,ctub7@g.com,Start,2025-11-01 00:01:20,,
+ctub-7,ctub,ctub7@g.com,Stop,2025-11-01 00:15:22,15.00,30.00
+ctub-7,ctub,ctub7@g.com,Start,2025-11-01 00:01:50,,
+ctub-7,ctub,ctub7@g.com,Stop,N/A,0.00,30.00
+ctub-9,ctub,ctub9@g.com,Start,2025-10-31 19:13:36,,
+ctub-9,ctub,ctub9@g.com,Stop,2025-10-31 19:18:00,5.00,30.00
+ctub-9,ctub,ctub9@g.com,Start,2025-10-31 23:58:43,,
+ctub-9,ctub,ctub9@g.com,Stop,2025-11-01 00:15:22,17.00,30.00
+ctub-2,ctub,ctub2@g.com,Start,2025-10-31 19:13:36,,
+ctub-2,ctub,ctub2@g.com,Stop,2025-10-31 19:18:00,5.00,30.00
+ctub-2,ctub,ctub2@g.com,Start,2025-11-01 00:01:19,,
+ctub-2,ctub,ctub2@g.com,Stop,2025-11-01 00:15:22,15.00,30.00
+ctub-5,ctub,ctub5@g.com,Start,2025-10-31 19:13:39,,
+ctub-5,ctub,ctub5@g.com,Stop,2025-10-31 19:18:00,5.00,30.00
+ctub-5,ctub,ctub5@g.com,Start,2025-11-01 00:01:19,,
+ctub-5,ctub,ctub5@g.com,Stop,2025-11-01 00:15:22,15.00,30.00
+ctub-1,ctub,ctub1@g.com,Start,2025-10-31 19:13:40,,
+ctub-1,ctub,ctub1@g.com,Stop,2025-10-31 19:18:00,5.00,30.00
+ctub-1,ctub,ctub1@g.com,Start,2025-11-01 00:01:19,,
+ctub-1,ctub,ctub1@g.com,Stop,2025-11-01 00:15:22,15.00,30.00
+ctub-6,ctub,ctub6@g.com,Start,2025-10-31 19:13:40,,
+ctub-6,ctub,ctub6@g.com,Stop,2025-10-31 19:18:00,5.00,30.00
+ctub-6,ctub,ctub6@g.com,Start,2025-11-01 00:01:19,,
+ctub-6,ctub,ctub6@g.com,Stop,2025-11-01 00:15:22,15.00,30.00
+ctub-3,ctub,ctub3@g.com,Start,2025-10-31 19:13:41,,
+ctub-3,ctub,ctub3@g.com,Stop,2025-10-31 19:18:00,5.00,30.00
+ctub-3,ctub,ctub3@g.com,Start,2025-11-01 00:01:19,,
+ctub-3,ctub,ctub3@g.com,Stop,2025-11-01 00:15:22,15.00,30.00
+ctub-3,ctub,ctub3@g.com,Start,2025-11-01 00:01:50,,
+ctub-3,ctub,ctub3@g.com,Stop,N/A,0.00,30.00
+ctub-4,ctub,ctub4@g.com,Start,2025-10-31 19:13:43,,
+ctub-4,ctub,ctub4@g.com,Stop,2025-10-31 19:18:00,5.00,30.00
+ctub-4,ctub,ctub4@g.com,Start,2025-11-01 00:01:20,,
+ctub-4,ctub,ctub4@g.com,Stop,2025-11-01 00:15:22,15.00,30.00
+ctub-4,ctub,ctub4@g.com,Start,2025-11-01 00:01:21,,
+ctub-4,ctub,ctub4@g.com,Stop,N/A,0.00,30.00
+ctub-11,ctub,ctub11@g.com,Start,2025-10-31 19:13:50,,
+ctub-11,ctub,ctub11@g.com,Stop,2025-10-31 19:18:31,5.00,30.00
+ctub-11,ctub,ctub11@g.com,Start,2025-11-01 00:01:20,,
+ctub-11,ctub,ctub11@g.com,Stop,N/A,0.00,30.00
+ctub-11,ctub,ctub11@g.com,Start,2025-11-01 00:01:22,,
+ctub-11,ctub,ctub11@g.com,Stop,N/A,0.00,30.00
+ctub-12,ctub,ctub12@g.com,Start,2025-10-31 19:13:52,,
+ctub-12,ctub,ctub12@g.com,Stop,2025-10-31 19:18:31,5.00,30.00
+ctub-12,ctub,ctub12@g.com,Start,2025-11-01 00:01:19,,
+ctub-12,ctub,ctub12@g.com,Stop,N/A,0.00,30.00
+ctub-15,ctub,ctub15@g.com,Start,2025-10-31 19:15:11,,
+ctub-15,ctub,ctub15@g.com,Stop,2025-10-31 19:18:31,4.00,30.00
+ctub-15,ctub,ctub15@g.com,Start,2025-11-01 00:01:46,,
+ctub-15,ctub,ctub15@g.com,Stop,N/A,0.00,30.00
+ctub-15,ctub,ctub15@g.com,Start,2025-11-01 00:01:49,,
+ctub-15,ctub,ctub15@g.com,Stop,N/A,0.00,30.00
+ctub-15,ctub,ctub15@g.com,Start,2025-11-01 00:01:51,,
+ctub-15,ctub,ctub15@g.com,Stop,N/A,0.00,30.00
+ctub-13,ctub,ctub13@g.com,Start,2025-10-31 19:15:11,,
+ctub-13,ctub,ctub13@g.com,Stop,2025-10-31 19:18:31,4.00,30.00
+ctub-13,ctub,ctub13@g.com,Start,2025-11-01 00:01:36,,
+ctub-13,ctub,ctub13@g.com,Stop,N/A,0.00,30.00
+ctub-13,ctub,ctub13@g.com,Start,2025-11-01 00:01:51,,
+ctub-13,ctub,ctub13@g.com,Stop,N/A,0.00,30.00

@@ -1,0 +1,3 @@
+VM Name,Training Name,User Email,Action,Time,Duration (mins),Rate
+docker-test-1,dockertest,dockertestvm1@gmail.com,Start,2025-02-07 17:22:33,,
+docker-test-1,dockertest,dockertestvm1@gmail.com,Stop,2025-02-08 08:25:00,903.00,32.00

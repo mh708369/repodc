@@ -1,0 +1,27 @@
+VM Name,Training Name,User Email,Action,Time,Duration (mins),Rate
+ubuntutrn-1,ubuntutrn,ubtrn1@g.com,Start,2025-10-09 12:40:06,,
+ubuntutrn-1,ubuntutrn,ubtrn1@g.com,Stop,2025-10-09 12:42:31,3.00,40.00
+ubuntutrn-5,ubuntutrn,ubtrn5@g.com,Start,2025-10-09 12:40:10,,
+ubuntutrn-5,ubuntutrn,ubtrn5@g.com,Stop,2025-10-09 12:42:31,3.00,40.00
+ubuntutrn-8,ubuntutrn,ubtrn8@g.com,Start,2025-10-09 12:40:11,,
+ubuntutrn-8,ubuntutrn,ubtrn8@g.com,Stop,2025-10-09 12:42:31,3.00,40.00
+ubuntutrn-10,ubuntutrn,ubtrn10@g.com,Start,2025-10-09 12:40:11,,
+ubuntutrn-10,ubuntutrn,ubtrn10@g.com,Stop,2025-10-09 12:42:31,3.00,40.00
+ubuntutrn-4,ubuntutrn,ubtrn4@g.com,Start,2025-10-09 12:40:11,,
+ubuntutrn-4,ubuntutrn,ubtrn4@g.com,Stop,2025-10-09 12:42:31,3.00,40.00
+ubuntutrn-2,ubuntutrn,ubtrn2@g.com,Start,2025-10-09 12:40:12,,
+ubuntutrn-2,ubuntutrn,ubtrn2@g.com,Stop,2025-10-09 12:42:31,3.00,40.00
+ubuntutrn-6,ubuntutrn,ubtrn6@g.com,Start,2025-10-09 12:40:13,,
+ubuntutrn-6,ubuntutrn,ubtrn6@g.com,Stop,2025-10-09 12:42:31,3.00,40.00
+ubuntutrn-7,ubuntutrn,ubtrn7@g.com,Start,2025-10-09 12:40:13,,
+ubuntutrn-7,ubuntutrn,ubtrn7@g.com,Stop,2025-10-09 12:42:31,3.00,40.00
+ubuntutrn-9,ubuntutrn,ubtrn9@g.com,Start,2025-10-09 12:40:17,,
+ubuntutrn-9,ubuntutrn,ubtrn9@g.com,Stop,2025-10-09 12:42:31,3.00,40.00
+ubuntutrn-3,ubuntutrn,ubtrn3@g.com,Start,2025-10-09 12:40:17,,
+ubuntutrn-3,ubuntutrn,ubtrn3@g.com,Stop,2025-10-09 12:42:31,3.00,40.00
+ubuntutrn-12,ubuntutrn,ubtrn12@g.com,Start,2025-10-09 12:40:30,,
+ubuntutrn-12,ubuntutrn,ubtrn12@g.com,Stop,2025-10-09 12:42:57,3.00,40.00
+ubuntutrn-14,ubuntutrn,ubtrn14@g.com,Start,2025-10-09 12:40:33,,
+ubuntutrn-14,ubuntutrn,ubtrn14@g.com,Stop,2025-10-09 12:42:59,3.00,40.00
+ubuntutrn-13,ubuntutrn,ubtrn13@g.com,Start,2025-10-09 12:40:34,,
+ubuntutrn-13,ubuntutrn,ubtrn13@g.com,Stop,2025-10-09 12:42:59,3.00,40.00

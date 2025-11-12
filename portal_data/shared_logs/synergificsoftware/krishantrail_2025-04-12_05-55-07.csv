@@ -1,0 +1,9 @@
+VM Name,Training Name,User Email,Action,Time,Duration (mins),Rate
+krishantrail-1,krishantrail,imkrishanagarwal@gmail.com,Start,2025-04-09 14:08:13,,
+krishantrail-1,krishantrail,imkrishanagarwal@gmail.com,Stop,2025-04-09 14:10:40,3.00,65.00
+krishantrail-1,krishantrail,imkrishanagarwal@gmail.com,Start,2025-04-11 21:00:32,,
+krishantrail-1,krishantrail,imkrishanagarwal@gmail.com,Stop,2025-04-12 00:00:00,180.00,65.00
+krishantrail-2,krishantrail,imkrishan@gmail.com,Start,2025-04-10 17:36:04,,
+krishantrail-2,krishantrail,imkrishan@gmail.com,Stop,2025-04-10 17:36:32,1.00,60.00
+krishantrail-2,krishantrail,imkrishan@gmail.com,Start,2025-04-11 21:00:32,,
+krishantrail-2,krishantrail,imkrishan@gmail.com,Stop,2025-04-12 00:00:00,180.00,60.00

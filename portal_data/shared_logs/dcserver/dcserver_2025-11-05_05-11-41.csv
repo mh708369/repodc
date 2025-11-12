@@ -1,0 +1,3 @@
+VM Name,Training Name,User Email,Action,Time,Duration (mins),Rate
+dcserver-1,dcserver,serve1@g.com,Start,2025-11-05 10:31:47,,
+dcserver-1,dcserver,serve1@g.com,Stop,2025-11-05 10:41:32,10.00,70.00

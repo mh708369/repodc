@@ -1,0 +1,22 @@
+# Node & Build
+node_modules/
+dist/
+build/
+.env
+
+# Docker Data
+portal_data/mongodb/
+portal_data/redis/
+
+# Logs
+*.log
+logs/
+
+# IDE / System
+.vscode/
+.idea/
+.DS_Store
+
+# Cloud credentials
+backup/worker/*.json
+*.json

@@ -1,0 +1,3 @@
+VM Name,Training Name,User Email,Action,Time,Duration (mins),Rate
+hypervserver-1,hypervserver,hypsr1@g.com,Start,2025-11-05 10:44:21,,
+hypervserver-1,hypervserver,hypsr1@g.com,Stop,2025-11-05 10:45:37,2.00,70.00

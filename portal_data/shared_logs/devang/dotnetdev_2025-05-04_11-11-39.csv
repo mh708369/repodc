@@ -1,0 +1,17 @@
+VM Name,Training Name,User Email,Action,Time,Duration (mins),Rate
+dotnet-dev-2,dotnetdev,dotusr2@gmail.com,Start,2025-05-04 12:30:39,,
+dotnet-dev-2,dotnetdev,dotusr2@gmail.com,Stop,2025-05-04 12:30:54,1.00,30.00
+dotnet-dev-2,dotnetdev,dotusr2@gmail.com,Start,2025-05-04 16:13:18,,
+dotnet-dev-2,dotnetdev,dotusr2@gmail.com,Stop,2025-05-04 16:17:41,5.00,30.00
+dotnet-dev-3,dotnetdev,dotusr3@gmail.com,Start,2025-05-04 12:30:39,,
+dotnet-dev-3,dotnetdev,dotusr3@gmail.com,Stop,2025-05-04 12:30:54,1.00,30.00
+dotnet-dev-3,dotnetdev,dotusr3@gmail.com,Start,2025-05-04 16:13:18,,
+dotnet-dev-3,dotnetdev,dotusr3@gmail.com,Stop,2025-05-04 16:17:41,5.00,30.00
+dotnet-dev-1,dotnetdev,dotusr1@gmail.com,Start,2025-05-04 12:30:40,,
+dotnet-dev-1,dotnetdev,dotusr1@gmail.com,Stop,2025-05-04 12:30:54,1.00,30.00
+dotnet-dev-1,dotnetdev,dotusr1@gmail.com,Start,2025-05-04 16:13:18,,
+dotnet-dev-1,dotnetdev,dotusr1@gmail.com,Stop,2025-05-04 16:17:41,5.00,30.00
+dotnet-dev-4,dotnetdev,dotusr4@gmail.com,Start,2025-05-04 12:30:44,,
+dotnet-dev-4,dotnetdev,dotusr4@gmail.com,Stop,2025-05-04 12:30:54,1.00,30.00
+dotnet-dev-4,dotnetdev,dotusr4@gmail.com,Start,2025-05-04 16:13:18,,
+dotnet-dev-4,dotnetdev,dotusr4@gmail.com,Stop,2025-05-04 16:17:41,5.00,30.00

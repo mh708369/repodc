@@ -1,0 +1,3 @@
+VM Name,Training Name,User Email,Action,Time,Duration (mins),Rate
+trainervm-1,trainervm,trainer01@g.com,Start,2025-10-09 12:49:24,,
+trainervm-1,trainervm,trainer01@g.com,Stop,2025-10-09 21:45:00,536.00,35.00
